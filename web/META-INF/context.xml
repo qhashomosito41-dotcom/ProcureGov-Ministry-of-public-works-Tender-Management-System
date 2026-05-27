@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    context.xml - ProcureGov Application Context
+    Connection pooling is handled programmatically by DBUtil (DBCP2).
+    No JNDI resource needed. This resolves the NetBeans "Resolve Data Sources" dialog.
+-->
+<Context path="/MositoQhasho2333952" reloadable="true">
+</Context>
